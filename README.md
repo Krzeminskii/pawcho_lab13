@@ -1,6 +1,6 @@
-# PAwChO - Laboratorium 13 i 13D: LEMP Stack + Docker Secrets
+# PAwChO - Laboratorium 13 i 13D
 
-**Autor:** Jan Krzemiński  101605
+**Autor:** Jan Krzemiński 101605
 
 ---
 ## CZĘŚĆ OBOWIĄZKOWA
